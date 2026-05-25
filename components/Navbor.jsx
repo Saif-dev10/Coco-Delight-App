@@ -27,7 +27,7 @@ export function Navbar() {
           className="text-2xl font-bold cursor-pointer active:opacity-75 text-white tracking-tight"
           onClick={() => handleNavigate("/")}
         >
-          TradeCraft
+          Coco Delight
         </div>
 
         <ul className="hidden lg:flex flex-1 justify-end items-center space-x-8">
@@ -41,7 +41,7 @@ export function Navbar() {
             className="hover:text-white active:opacity-75 transition-colors duration-200 cursor-pointer font-medium"
           >
             <Link href="/about">
-              About
+              About Us
             </Link>
             
           </li>
@@ -49,13 +49,13 @@ export function Navbar() {
             className="hover:text-white active:opacity-75 transition-colors duration-200 cursor-pointer font-medium"
             onClick={() => handleNavigate("/services")}
           >
-            Services
+            Enrolment
           </li>
           <li 
             className="hover:text-white active:opacity-75 transition-colors duration-200 cursor-pointer font-medium"
             onClick={() => handleNavigate("/contact")}
           >
-            Contact
+            Mission
           </li>
         </ul>
 
